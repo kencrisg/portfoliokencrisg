@@ -15,7 +15,7 @@ const iconPath = iconPaths[icon];
 const attrs: HTMLAttributes<'svg'> = {};
 if (size) attrs.style = { '--size': size };
 
-// 1. DICCIONARIO DE TAMAÑOS (ViewBox Map)
+// DICCIONARIO DE TAMAÑOS (ViewBox Map)
 // Aquí definimos qué iconos tienen tamaños especiales.
 // Si el icono no está en esta lista, usará el default (256 256).
 const customViewBoxes: Record<string, string> = {
@@ -26,7 +26,7 @@ const customViewBoxes: Record<string, string> = {
     
 };
 
-// 2. Lógica para elegir el viewBox correcto
+
 const currentViewBox = customViewBoxes[icon] || '0 0 256 256';
 
 const gradientId = 'icon-gradient-' + Math.round(Math.random() * 10e12).toString(36);
