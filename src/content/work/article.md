@@ -28,4 +28,4 @@ El proyecto fue gestionado bajo el marco de trabajo **SCRUM**, priorizando entre
 
 Los resultados evidenciaron una **mejora significativa en la accesibilidad a la información**, mayor eficiencia operativa y un alto nivel de satisfacción en pruebas de usabilidad remota. La solución final se presenta como una plataforma **escalable, sostenible y alineada con estándares internacionales**, fortaleciendo la cultura de toma de decisiones basada en datos dentro del entorno académico.
 
-📄 *Artículo publicado en el* **Journal of Advanced Research in Applied Sciences and Engineering Technology (ISSN: 2462-1943)**.
+📄 *Artículo en espera de publicación en el* **Journal of Advanced Research in Applied Sciences and Engineering Technology (ISSN: 2462-1943)**.

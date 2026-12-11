@@ -1,6 +1,8 @@
 ---
-title: Billetera digital con stablecoins en ITS
+title: Billetera digital Utransfer
 publishDate: 2026-08-01
+img: /assets/its.png
+img_alt: Utransfer billetera digital.
 description: |
   Participé en el desarrollo de una billetera digital con stablecoins.
   Desarrollé de extremo a extremo la integración con el proveedor de stablecoins,
