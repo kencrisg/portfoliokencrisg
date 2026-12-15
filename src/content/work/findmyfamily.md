@@ -1,6 +1,6 @@
 ---
 title: FindMyFamily
-img: /assets/findmyfamily.JPEG
+img: /assets/findmyfamily.jpg
 img_alt: FindMyFamily, aplicación de localización familiar.
 description: |
   FindMyFamily es una aplicación móvil que permite pedir la ubicación de un familiar y verla en el mapa.
