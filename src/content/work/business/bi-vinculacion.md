@@ -8,6 +8,7 @@ description: |
   para el análisis, visualización y seguimiento de proyectos de Vinculación
   con la Sociedad en la Universidad Técnica del Norte.
 tags:
+  - Datos & BI
   - Power BI
   - Business Intelligence
   - Data Analytics

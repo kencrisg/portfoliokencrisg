@@ -8,6 +8,7 @@ description: |
   orientada a la visualización, aprobación y rechazo de transacciones, con dashboards,
   autenticación por roles, gráficos interactivos y soporte para modo oscuro.
 tags:
+  - Software
   - Flutter
   - Dart
   - Mobile Development

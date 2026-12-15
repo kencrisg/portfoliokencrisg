@@ -8,6 +8,7 @@ description: |
   enfocado en presencia digital, experiencia de usuario y conversión
   de clientes, utilizando tecnologías modernas de frontend y backend.
 tags:
+  - Software
   - Full Stack
   - Frontend
   - Backend

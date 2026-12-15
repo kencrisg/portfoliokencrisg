@@ -1,19 +1,17 @@
 ---
-import { getCollection } from "astro:content";
+import { getFeaturedProjects } from "../projects";
 import ContactCTA from "../components/ContactCTA.astro";
 import Grid from "../components/Grid.astro";
 import Hero from "../components/Hero.astro";
 import PortfolioPreview from "../components/PortfolioPreview.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const projects = (await getCollection("work")).sort(
-  (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf()
-);
+const projects = await getFeaturedProjects();
 ---
 
 <BaseLayout
   title="Proyectos | Cristian Castro"
-  description="Proyectos mas recientes de Cristian Castro Gómez"
+  description="Proyectos de software e inteligencia de negocios de Cristian Castro Gómez"
 >
   <div class="stack gap-20">
     <main class="wrapper stack gap-8">

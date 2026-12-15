@@ -8,6 +8,7 @@ description: |
   Desarrollé de extremo a extremo la integración con el proveedor de stablecoins,
   desde los microservicios hasta los flujos en la app móvil.
 tags:
+  - Software
   - NestJS
   - React Native
 ---
