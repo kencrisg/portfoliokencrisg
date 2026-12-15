@@ -5,7 +5,7 @@
 Portafolio profesional desarrollado para presentar mi perfil como **Ingeniero de Software**, con experiencia en **Frontend, Backend y Business Intelligence**, enfocado en crear soluciones tecnológicas con impacto real y valor estratégico.
 
 🔗 **Sitio web:** https://cristiancastrodev.vercel.app  
-🔗 **LinkedIn:** https://www.linkedin.com/in/cristian-jefferson-castro-gómez  
+🔗 **LinkedIn:** https://www.linkedin.com/in/cristian-jefferson-castro-gomez
 🔗 **GitHub:** https://github.com/kencrisg  
 
 ---
@@ -114,7 +114,7 @@ Artículo derivado de mi tesis de grado, enfocado en el uso de **Business Intell
 Estoy abierto a oportunidades **remotas o presenciales**, donde pueda aportar con mis conocimientos y seguir creciendo profesionalmente.
 
 📧 **Email:** kencrisgdev@gmail.com
-💼 **LinkedIn:** https://www.linkedin.com/in/cristian-jefferson-castro-gómez  
+💼 **LinkedIn:** https://www.linkedin.com/in/cristian-jefferson-castro-gomez
 
 ---
 

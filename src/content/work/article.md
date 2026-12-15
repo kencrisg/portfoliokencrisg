@@ -7,6 +7,7 @@ description: |
   Artículo científico enfocado en la aplicación de Business Intelligence para mejorar la toma de decisiones estratégicas
   en procesos de vinculación universitaria, integrando Power BI, Data Warehouse y estándares internacionales de calidad de datos.
 tags:
+  - Datos & BI
   - Business Intelligence
   - Power BI
   - Data Analytics

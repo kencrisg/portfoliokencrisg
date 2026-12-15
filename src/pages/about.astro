@@ -6,13 +6,13 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="Acerca de | Cristian Castro"
-  description="Perfil de Cristian Castro, ingeniero de software con experiencia en desarrollo backend y análisis de datos."
+  description="Perfil de Cristian Castro, ingeniero de software con experiencia en desarrollo backend y full stack, análisis de datos e inteligencia de negocios."
 >
   <div class="stack gap-20">
     <main class="wrapper about">
       <Hero
         title="Acerca de mí"
-        tagline="Ingeniero de software con experiencia en desarrollo backend y análisis de datos."
+        tagline="Ingeniero de software con experiencia en desarrollo backend y full stack, análisis de datos e inteligencia de negocios."
       >
         <img
           width="1553"
@@ -26,16 +26,19 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         <h2 class="section-title">Perfil profesional</h2>
         <div class="content">
           <p>
-            <strong>Desarrollo backend.</strong> Como desarrollador full stack
+            <strong>Desarrollo backend y full stack.</strong> Como desarrollador full stack
             en ITS, construí microservicios con NestJS y TypeScript aplicando
             DDD y CQRS. Integré Loopay para habilitar depósitos, retiros y
             transferencias entre usuarios de una billetera digital con
             stablecoins, desde los servicios hasta los flujos en React Native.
+            En mi proyecto personal <a href="/work/findmyfamily/">FindMyFamily</a>,
+            diseñé y desarrollé el backend en .NET (C#) con Arquitectura Limpia.
           </p>
           <p>
             <strong>Análisis de datos e inteligencia de negocios.</strong>
             En mi tesis universitaria analicé datos institucionales sobre los
-            procesos de vinculación con la sociedad. Trabajé en la gestión y
+            procesos de vinculación con la sociedad. Diseñé un Data Warehouse con la metodología Inmon
+            y desarrollé procesos ETL. Trabajé en la gestión y
             calidad de los datos, modelé indicadores y desarrollé dashboards
             con Power BI Desktop y Power BI Service para apoyar la toma de
             decisiones.
@@ -51,24 +54,24 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         </div>
       </section>
       <section>
-        <h2 class="section-title">Skills</h2>
+        <h2 class="section-title">Habilidades</h2>
         <div class="content">
           <ul class="skills-list">
             <li>
               <span class="label">Backend:</span>
-              <span>Node.js, NestJS, TypeScript, APIs REST, Swagger, SQL, DDD, CQRS, Docker y Docker Swarm</span>
+              <span>.NET (C#), Node.js, NestJS, TypeScript, APIs REST, Swagger, SQL, DDD, CQRS, Docker y Docker Swarm</span>
             </li>
             <li>
               <span class="label">Business Intelligence:</span>
-              <span>Power BI Desktop, Power BI Service, modelado de datos, ETL, dashboards y visualización de datos</span>
+              <span>Power BI Desktop, Power BI Service, Power Query, DAX, Data Warehouse, modelado de datos, ETL, dashboards y visualización de datos</span>
             </li>
             <li>
               <span class="label">Frontend y móvil:</span>
-              <span>HTML, CSS, JavaScript, Astro, React y React Native</span>
+              <span>HTML, CSS, JavaScript, Angular, Astro, React y React Native</span>
             </li>
             <li>
               <span class="label">Otros:</span>
-              <span>Metodologías ágiles</span>
+              <span>Git, GitHub Actions y metodologías ágiles</span>
             </li>
           </ul>
         </div>
@@ -88,7 +91,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
   .skills-list li {
     display: grid;
-    grid-template-columns: 180px 1fr;
+    grid-template-columns: 1fr;
     gap: 0.5rem;
     margin-bottom: 0.75rem;
   }
@@ -142,6 +145,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   }
 
   @media (min-width: 50em) {
+    .skills-list li {
+      grid-template-columns: 180px 1fr;
+    }
+
     .about {
       display: grid;
       grid-template-columns: 1fr 60% 1fr;
