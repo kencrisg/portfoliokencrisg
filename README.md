@@ -1,121 +1,44 @@
-# 🚀 Cristian Castro — Software Engineer & Data Enthusiast
+# Cristian Castro Gómez · Ingeniero de software
 
-![Portfolio Preview](./public/preview.jpg)
+[Ver portafolio](https://cristiancastrodev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/cristian-jefferson-castro-gomez) · [GitHub](https://github.com/kencrisg) · [Correo](mailto:kencrisgdev@gmail.com)
 
-Portafolio profesional desarrollado para presentar mi perfil como **Ingeniero de Software**, con experiencia en **Frontend, Backend y Business Intelligence**, enfocado en crear soluciones tecnológicas con impacto real y valor estratégico.
+Desarrollo aplicaciones web y móviles con especial interés en el backend. Trabajo con **NestJS, TypeScript y .NET (C#)** para construir APIs y microservicios. En inteligencia de negocios, diseño procesos de integración de datos y paneles de **Power BI** para que los equipos puedan seguir sus indicadores.
 
-🔗 **Sitio web:** https://cristiancastrodev.vercel.app  
-🔗 **LinkedIn:** https://www.linkedin.com/in/cristian-jefferson-castro-gomez
-🔗 **GitHub:** https://github.com/kencrisg  
+## Proyectos destacados
 
----
+| Proyecto | Mi contribución |
+| --- | --- |
+| [Utransfer](./src/content/work/its.md) | Integré un proveedor de *stablecoins* en una billetera digital. Implementé depósitos, retiros y transferencias entre usuarios, desde los microservicios en NestJS hasta la aplicación en React Native. |
+| [FindMyFamily](./src/content/work/findmyfamily.md) | Diseñé y desarrollé el backend en .NET que permite solicitar la ubicación de un familiar y consultarla en un mapa desde la aplicación móvil. |
+| [Vinculación con la Sociedad](./src/content/work/business/bi-vinculacion.md) | Implementé una plataforma de inteligencia de negocios para que la Universidad Técnica del Norte pudiera analizar y dar seguimiento a sus proyectos de vinculación mediante paneles de Power BI. |
+| [Investigación sobre vinculación universitaria](./src/content/work/article.md) | En un artículo derivado de mi tesis, estudié cómo combinar un almacén de datos, estándares de calidad y Power BI para apoyar la toma de decisiones académicas. |
+| [BlindShades](./src/content/work/blindshades.md) | Desarrollé un sitio comercial con React, Tailwind CSS y NestJS para que los clientes de un negocio de cortinas pudieran explorar su catálogo y contactar al equipo de ventas. |
 
-## 🧠 Sobre mí
+## Cómo está construido el portafolio
 
-Soy desarrollador de software con fuerte interés en el **desarrollo full-stack** y el **análisis de datos**.  
-Durante mi formación académica me especialicé en **Business Intelligence**, trabajando con **Power BI Desktop y Power BI Service**, lo que despertó mi pasión por el mundo de los datos y la toma de decisiones basada en información.
+Este repositorio contiene el código del sitio y las fichas de los proyectos. Usé **Astro 5, TypeScript y CSS** para crear un sitio estático con diseño adaptable y temas claro y oscuro.
 
-Disfruto diseñar interfaces modernas, construir APIs escalables y transformar datos en conocimiento accionable.
+[![Vista previa del portafolio de Cristian Castro Gómez](./public/preview.jpg)](https://cristiancastrodev.vercel.app/)
 
----
+### Desarrollo local
 
-## 🛠️ Tecnologías Principales
+Para ejecutar el sitio, recomiendo Node.js 22 y npm 10.
 
-### Frontend
-- Astro
-- React
-- HTML5, CSS3, JavaScript
-- Tailwind CSS
-- UX/UI básico y diseño responsivo
+```bash
+git clone https://github.com/kencrisg/portfoliokencrisg.git
+cd portfoliokencrisg
+npm ci
+npm run dev
+```
 
-### Backend
-- Node.js
-- NestJS
-- APIs REST
-- Autenticación y control de roles
-- Bases de datos relacionales (SQL)
+Abre [localhost:4321](http://localhost:4321) o la dirección que indique Astro en la terminal.
 
-### Mobile
-- Flutter (Dart)
-- Consumo de APIs
-- Gestión de estado
-- Visualización de datos
+Para revisar la versión de producción, ejecuta `npm run build` y luego `npm run preview`. Astro genera los archivos estáticos en `dist/`.
 
-### Business Intelligence & Data
-- Power BI Desktop
-- Power BI Service
-- Modelado de datos
-- Dashboards interactivos
-- ETL básico
-- Análisis para toma de decisiones
+### Actualizar los proyectos
 
----
+Cada archivo Markdown de [src/content/work](./src/content/work) genera una página en `/work/`. La ruta conserva las subcarpetas del archivo.
 
-## 📌 Proyectos Destacados
-
-### 🔹 Blindshades — Plataforma Web Full-Stack
-Aplicación web desarrollada con **NestJS** en el backend y **React + Tailwind CSS** en el frontend.  
-Proyecto desplegado y utilizado por un negocio real del sector comercial.
-
-**Características:**
-- Arquitectura escalable
-- Interfaz moderna e interactiva
-- Despliegue en producción
-- Enfoque en experiencia de usuario
-
----
-
-### 🔹 Pasarela de Pagos — App Móvil (Flutter)
-Frontend móvil de una pasarela de pagos académica, conectada a un backend en **NestJS**.
-
-**Funcionalidades:**
-- Login para administradores y clientes
-- Aprobación y rechazo de transacciones
-- Historial de pagos
-- Visualización de métricas con gráficas
-- Dark Mode
-
-**Tecnologías y librerías usadas:**
-- Flutter & Dart
-- dio (consumo de APIs)
-- shared_preferences
-- flutter_secure_storage
-- fl_chart (gráficas)
-- flutter_animate
-- url_launcher
-
----
-
-### 🔹 Artículo Científico — Business Intelligence
-📄 **A Data-Driven Approach to Strategic Decision-Making in Academic Linkage Process**
-
-Artículo derivado de mi tesis de grado, enfocado en el uso de **Business Intelligence** para mejorar la toma de decisiones estratégicas en procesos académicos de vinculación con la sociedad.
-
-**Aportes:**
-- Análisis de datos institucionales
-- Modelado de indicadores clave
-- Uso de dashboards en Power BI
-- Enfoque en decisiones basadas en datos
-
----
-
-## 🎯 Enfoque Profesional
-
-- Desarrollo Full-Stack
-- Análisis y visualización de datos
-- Soluciones orientadas a negocio
-- Aprendizaje continuo
-- Trabajo con metodologías ágiles
-
----
-
-## 📬 Contacto
-
-Estoy abierto a oportunidades **remotas o presenciales**, donde pueda aportar con mis conocimientos y seguir creciendo profesionalmente.
-
-📧 **Email:** kencrisgdev@gmail.com
-💼 **LinkedIn:** https://www.linkedin.com/in/cristian-jefferson-castro-gomez
-
----
-
-⭐ Si te interesa mi perfil, ¡no dudes en contactarme!
+1. Crea una ficha con los campos obligatorios `title`, `description` y `tags` definidos en [src/content.config.ts](./src/content.config.ts).
+2. Si la ficha incluye una imagen, guárdala en [public/assets](./public/assets) y completa `img` e `img_alt`.
+3. Para destacar el proyecto en la portada y en la sección de proyectos, añade su ruta relativa sin la extensión `.md` a la lista `featured` de [src/projects.ts](./src/projects.ts). El orden de la lista determina el de las tarjetas.
